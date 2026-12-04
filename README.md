@@ -1,5 +1,8 @@
 # fb-project3
 
+## AI Usage disclaimer:
+AI was used to generate simple exposition in the README and also LOREM Ipsum. 
+
 ## Content Randomization
 
 Each time the "Start over" button is clicked, a random lorem ipsum paragraph is shown as the text to type. The paragraphs are kept in an array in `script.js`. `loadRandomParagraph()` leaves out the paragraph already on screen, so you always get a different one. It then picks one of the rest at random and puts it in the `#origin-text p` element. The typing check reads the paragraph from the page each time it runs, so it always compares against the text being shown.
@@ -31,7 +34,7 @@ loadRandomParagraph();
 
 The page shows a **Top 3 Fastest** list under the timer. The list is saved with the browser's `localStorage` API, so it is still there after a refresh or after closing and reopening the browser.
 
-### What localStorage is
+### How the local storage works:
 
 `localStorage` is a small key/value store that the browser keeps separately for each site. It has three methods that matter here:
 
