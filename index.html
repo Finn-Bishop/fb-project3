@@ -20,7 +20,7 @@
         </article><!-- .intro -->
         <section class="test-area">
             <div id="origin-text">
-                <p>The text to test.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
             </div><!-- #origin-text -->
 
             <div class="test-wrapper">
@@ -30,10 +30,27 @@
             <div class="meta">
                 <section id="clock">
                     <div class="timer">00:00:00</div>
+
+                    <div class="metrics">
+                        <div id="wpm" class="metric">
+                            <span class="metric-label">WPM</span>
+                            <span class="metric-value">0</span>
+                        </div>
+                        <div id="errors" class="metric">
+                            <span class="metric-label">Errors</span>
+                            <span class="metric-value">0</span>
+                        </div>
+                    </div><!-- .metrics -->
                 </section>
 
                 <button id="reset">Start over</button>
             </div><!-- .meta -->
+
+            <section class="scores">
+                <h2>Top 3 Fastest</h2>
+                <!-- Filled in by renderScores() in script.js from localStorage. -->
+                <ol id="top-scores"></ol>
+            </section><!-- .scores -->
         </section><!-- .test-area -->
     </main>
 

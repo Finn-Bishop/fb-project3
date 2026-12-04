@@ -34,17 +34,4 @@ To receive full credit and satisfy the "Creativity" component of the rubric, you
 - **Live Performance Metrics:**
   - **WPM (Words Per Minute):** Calculate and display the WPM using the standard formula: `(Total Characters / 5) / (Total Seconds / 60)`.
   - **Error Counter:** Keep track of how many times the user makes a mistake (mismatching characters) during a single session.
-
-## Grading Rubric
-
-| Category            | Criteria                                                          | Weight |
-| :------------------ | :---------------------------------------------------------------- | :----- |
-| **Basic Logic**     | Timer functions correctly; input matches origin text exactly.     | 40%    |
-| **Visual Feedback** | Border color states (Grey/Blue/Red/Green) are accurately handled. | 20%    |
-| **Persistence**     | Top 3 scores are saved and retrieved via LocalStorage.            | 15%    |
-| **Code Quality**    | Proper formatting, descriptive variable names, and comments.      | 15%    |
-| **UX & Creativity** | Random text selection, WPM/Error tracking, and overall polish.    | 10%    |
-
-## Submission Instructions
-
-Submit your github repo link in canvas. Make sure you add your github pages link in your README.md file.
+  

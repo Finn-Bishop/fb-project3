@@ -186,3 +186,49 @@ body {
     color: white;
     background-color: #E95D0F;
 }
+
+/* Keep the button its natural height now that the clock column is taller. */
+#reset {
+    align-self: flex-start;
+}
+
+/* Live performance metrics: WPM and Errors side by side under the timer,
+   spread across the clock's width and no wider. */
+.metrics {
+    display: flex;
+    justify-content: space-between;
+}
+
+.metric {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.metric-label {
+    font-size: .8em;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #0D1B2E;
+}
+
+.metric-value {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+/* Top three fastest scores, loaded from localStorage. */
+.scores {
+    margin-top: 1.5em;
+}
+
+.scores h2 {
+    margin: 0 0 .25em;
+    font-size: 1.2em;
+    color: #0D1B2E;
+}
+
+#top-scores {
+    margin: 0;
+    padding-left: 1.5em;
+}
